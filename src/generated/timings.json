@@ -1,0 +1,2406 @@
+{
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-6%",
+  "pitch": "-2Hz",
+  "audioFile": "voice.mp3",
+  "audioDurationSec": 55.056,
+  "outroSeconds": 1.4,
+  "totalDurationSec": 56.456,
+  "fps": 30,
+  "durationInFrames": 1694,
+  "scenes": [
+    {
+      "id": "inicio",
+      "icon": "spark",
+      "headlineTop": "EL SILENCIO DEL",
+      "headlineAccent": "PRIMER INTENTO",
+      "headlineBottom": "",
+      "startMs": 0.0,
+      "endMs": 10186.17,
+      "startFrame": 0,
+      "endFrame": 306
+    },
+    {
+      "id": "tiempo",
+      "icon": "hourglass",
+      "headlineTop": "NO EXIJAS",
+      "headlineAccent": "TODO HOY",
+      "headlineBottom": "",
+      "startMs": 10186.17,
+      "endMs": 17965.42,
+      "startFrame": 306,
+      "endFrame": 539
+    },
+    {
+      "id": "disciplina",
+      "icon": "steps",
+      "headlineTop": "DISCIPLINA ES",
+      "headlineAccent": "UN PASO MÁS",
+      "headlineBottom": "",
+      "startMs": 17965.42,
+      "endMs": 27619.67,
+      "startFrame": 539,
+      "endFrame": 829
+    },
+    {
+      "id": "constancia",
+      "icon": "bars",
+      "headlineTop": "CONSTANCIA",
+      "headlineAccent": "QUE CONSTRUYE",
+      "headlineBottom": "",
+      "startMs": 27619.67,
+      "endMs": 36941.5,
+      "startFrame": 829,
+      "endFrame": 1108
+    },
+    {
+      "id": "tropiezos",
+      "icon": "mountain",
+      "headlineTop": "LOS TROPIEZOS",
+      "headlineAccent": "FILTRAN",
+      "headlineBottom": "",
+      "startMs": 36941.5,
+      "endMs": 44747.33,
+      "startFrame": 1108,
+      "endFrame": 1342
+    },
+    {
+      "id": "cierre",
+      "icon": "horizon",
+      "headlineTop": "DEJA QUE TU",
+      "headlineAccent": "CONSTANCIA",
+      "headlineBottom": "HABLE POR TI",
+      "startMs": 44747.33,
+      "endMs": 56456.0,
+      "startFrame": 1342,
+      "endFrame": 1694
+    }
+  ],
+  "subtitleChunks": [
+    {
+      "sceneId": "inicio",
+      "startMs": 103.21,
+      "endMs": 1060.67,
+      "words": [
+        {
+          "index": 0,
+          "text": "Casi",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 103.21,
+          "endMs": 422.38
+        },
+        {
+          "index": 1,
+          "text": "nadie",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 435.62,
+          "endMs": 807.95
+        },
+        {
+          "index": 2,
+          "text": "habla",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 821.29,
+          "endMs": 1060.67
+        }
+      ]
+    },
+    {
+      "sceneId": "inicio",
+      "startMs": 1073.92,
+      "endMs": 1898.42,
+      "words": [
+        {
+          "index": 3,
+          "text": "del",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 1073.92,
+          "endMs": 1260.09
+        },
+        {
+          "index": 4,
+          "text": "silencio",
+          "sceneId": "inicio",
+          "isKeyword": true,
+          "startMs": 1273.42,
+          "endMs": 1778.75
+        },
+        {
+          "index": 5,
+          "text": "de",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 1792.04,
+          "endMs": 1898.42
+        }
+      ]
+    },
+    {
+      "sceneId": "inicio",
+      "startMs": 1911.71,
+      "endMs": 3347.88,
+      "words": [
+        {
+          "index": 6,
+          "text": "los",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 1911.71,
+          "endMs": 2097.88
+        },
+        {
+          "index": 7,
+          "text": "primeros",
+          "sceneId": "inicio",
+          "isKeyword": true,
+          "startMs": 2111.17,
+          "endMs": 2589.88
+        },
+        {
+          "index": 8,
+          "text": "intentos.",
+          "sceneId": "inicio",
+          "isKeyword": true,
+          "startMs": 2603.21,
+          "endMs": 3347.88
+        }
+      ]
+    },
+    {
+      "sceneId": "inicio",
+      "startMs": 4268.62,
+      "endMs": 5545.21,
+      "words": [
+        {
+          "index": 9,
+          "text": "Empiezas",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 4268.62,
+          "endMs": 4893.62
+        },
+        {
+          "index": 10,
+          "text": "con",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 4906.92,
+          "endMs": 5093.09
+        },
+        {
+          "index": 11,
+          "text": "dudas,",
+          "sceneId": "inicio",
+          "isKeyword": true,
+          "startMs": 5106.38,
+          "endMs": 5545.21
+        }
+      ]
+    },
+    {
+      "sceneId": "inicio",
+      "startMs": 5771.29,
+      "endMs": 6848.42,
+      "words": [
+        {
+          "index": 12,
+          "text": "con",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 5771.29,
+          "endMs": 5957.46
+        },
+        {
+          "index": 13,
+          "text": "manos",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 5970.75,
+          "endMs": 6343.08
+        },
+        {
+          "index": 14,
+          "text": "torpes",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 6356.38,
+          "endMs": 6781.92
+        },
+        {
+          "index": 15,
+          "text": "y",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 6795.21,
+          "endMs": 6848.42
+        }
+      ]
+    },
+    {
+      "sceneId": "inicio",
+      "startMs": 6861.71,
+      "endMs": 8218.08,
+      "words": [
+        {
+          "index": 16,
+          "text": "sin",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 6861.71,
+          "endMs": 7061.17
+        },
+        {
+          "index": 17,
+          "text": "ninguna",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 7074.46,
+          "endMs": 7486.71
+        },
+        {
+          "index": 18,
+          "text": "garantía",
+          "sceneId": "inicio",
+          "isKeyword": true,
+          "startMs": 7500.0,
+          "endMs": 8071.79
+        },
+        {
+          "index": 19,
+          "text": "de",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 8085.12,
+          "endMs": 8218.08
+        }
+      ]
+    },
+    {
+      "sceneId": "inicio",
+      "startMs": 8231.38,
+      "endMs": 9268.63,
+      "words": [
+        {
+          "index": 20,
+          "text": "que",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 8231.38,
+          "endMs": 8364.34
+        },
+        {
+          "index": 21,
+          "text": "valga",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 8377.67,
+          "endMs": 8710.13
+        },
+        {
+          "index": 22,
+          "text": "la",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 8723.42,
+          "endMs": 8843.09
+        },
+        {
+          "index": 23,
+          "text": "pena.",
+          "sceneId": "inicio",
+          "isKeyword": false,
+          "startMs": 8856.38,
+          "endMs": 9268.63
+        }
+      ]
+    },
+    {
+      "sceneId": "tiempo",
+      "startMs": 10186.17,
+      "endMs": 11090.42,
+      "words": [
+        {
+          "index": 24,
+          "text": "El",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 10186.17,
+          "endMs": 10398.92
+        },
+        {
+          "index": 25,
+          "text": "error",
+          "sceneId": "tiempo",
+          "isKeyword": true,
+          "startMs": 10412.25,
+          "endMs": 10744.71
+        },
+        {
+          "index": 26,
+          "text": "no",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 10757.96,
+          "endMs": 10944.13
+        },
+        {
+          "index": 27,
+          "text": "es",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 10957.46,
+          "endMs": 11090.42
+        }
+      ]
+    },
+    {
+      "sceneId": "tiempo",
+      "startMs": 11103.71,
+      "endMs": 11968.09,
+      "words": [
+        {
+          "index": 28,
+          "text": "fallar",
+          "sceneId": "tiempo",
+          "isKeyword": true,
+          "startMs": 11103.71,
+          "endMs": 11462.75
+        },
+        {
+          "index": 29,
+          "text": "una",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 11476.08,
+          "endMs": 11635.66
+        },
+        {
+          "index": 30,
+          "text": "vez;",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 11648.92,
+          "endMs": 11968.09
+        }
+      ]
+    },
+    {
+      "sceneId": "tiempo",
+      "startMs": 12273.92,
+      "endMs": 13736.7,
+      "words": [
+        {
+          "index": 31,
+          "text": "es",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 12273.92,
+          "endMs": 12460.09
+        },
+        {
+          "index": 32,
+          "text": "exigir",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 12473.42,
+          "endMs": 12965.46
+        },
+        {
+          "index": 33,
+          "text": "resultados",
+          "sceneId": "tiempo",
+          "isKeyword": true,
+          "startMs": 12978.71,
+          "endMs": 13630.29
+        },
+        {
+          "index": 34,
+          "text": "de",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 13643.62,
+          "endMs": 13736.7
+        }
+      ]
+    },
+    {
+      "sceneId": "tiempo",
+      "startMs": 13750.0,
+      "endMs": 14973.41,
+      "words": [
+        {
+          "index": 35,
+          "text": "un",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 13750.0,
+          "endMs": 13936.17
+        },
+        {
+          "index": 36,
+          "text": "año",
+          "sceneId": "tiempo",
+          "isKeyword": true,
+          "startMs": 13949.46,
+          "endMs": 14228.71
+        },
+        {
+          "index": 37,
+          "text": "cuando",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 14242.04,
+          "endMs": 14521.29
+        },
+        {
+          "index": 38,
+          "text": "apenas",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 14534.58,
+          "endMs": 14973.41
+        }
+      ]
+    },
+    {
+      "sceneId": "tiempo",
+      "startMs": 14986.71,
+      "endMs": 15970.75,
+      "words": [
+        {
+          "index": 39,
+          "text": "llevas",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 14986.71,
+          "endMs": 15345.75
+        },
+        {
+          "index": 40,
+          "text": "una",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 15359.04,
+          "endMs": 15531.92
+        },
+        {
+          "index": 41,
+          "text": "semana",
+          "sceneId": "tiempo",
+          "isKeyword": true,
+          "startMs": 15545.21,
+          "endMs": 15970.75
+        }
+      ]
+    },
+    {
+      "sceneId": "tiempo",
+      "startMs": 15984.04,
+      "endMs": 17047.87,
+      "words": [
+        {
+          "index": 42,
+          "text": "tocando",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 15984.04,
+          "endMs": 16436.16
+        },
+        {
+          "index": 43,
+          "text": "la",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 16449.46,
+          "endMs": 16542.54
+        },
+        {
+          "index": 44,
+          "text": "puerta.",
+          "sceneId": "tiempo",
+          "isKeyword": false,
+          "startMs": 16555.83,
+          "endMs": 17047.87
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 17965.42,
+      "endMs": 19002.66,
+      "words": [
+        {
+          "index": 45,
+          "text": "La",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 17965.42,
+          "endMs": 18111.71
+        },
+        {
+          "index": 46,
+          "text": "disciplina",
+          "sceneId": "disciplina",
+          "isKeyword": true,
+          "startMs": 18125.0,
+          "endMs": 18763.29
+        },
+        {
+          "index": 47,
+          "text": "no",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 18776.58,
+          "endMs": 19002.66
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 19015.96,
+      "endMs": 20292.54,
+      "words": [
+        {
+          "index": 48,
+          "text": "nace",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 19015.96,
+          "endMs": 19375.0
+        },
+        {
+          "index": 49,
+          "text": "del",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 19388.29,
+          "endMs": 19561.17
+        },
+        {
+          "index": 50,
+          "text": "entusiasmo.",
+          "sceneId": "disciplina",
+          "isKeyword": true,
+          "startMs": 19574.46,
+          "endMs": 20292.54
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 21210.12,
+      "endMs": 22127.63,
+      "words": [
+        {
+          "index": 51,
+          "text": "Nace",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 21210.12,
+          "endMs": 21609.04
+        },
+        {
+          "index": 52,
+          "text": "el",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 21622.33,
+          "endMs": 21715.41
+        },
+        {
+          "index": 53,
+          "text": "día",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 21728.71,
+          "endMs": 21981.38
+        },
+        {
+          "index": 54,
+          "text": "que",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 21994.67,
+          "endMs": 22127.63
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 22140.96,
+      "endMs": 23311.16,
+      "words": [
+        {
+          "index": 55,
+          "text": "el",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 22140.96,
+          "endMs": 22247.34
+        },
+        {
+          "index": 56,
+          "text": "cansancio",
+          "sceneId": "disciplina",
+          "isKeyword": true,
+          "startMs": 22260.62,
+          "endMs": 22872.33
+        },
+        {
+          "index": 57,
+          "text": "te",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 22885.62,
+          "endMs": 23005.29
+        },
+        {
+          "index": 58,
+          "text": "pide",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 23018.62,
+          "endMs": 23311.16
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 23324.46,
+      "endMs": 24321.79,
+      "words": [
+        {
+          "index": 59,
+          "text": "parar",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 23324.46,
+          "endMs": 23656.92
+        },
+        {
+          "index": 60,
+          "text": "y",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 23670.21,
+          "endMs": 23750.0
+        },
+        {
+          "index": 61,
+          "text": "tú",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 23763.29,
+          "endMs": 23869.67
+        },
+        {
+          "index": 62,
+          "text": "eliges",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 23882.96,
+          "endMs": 24321.79
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 24335.12,
+      "endMs": 25345.75,
+      "words": [
+        {
+          "index": 63,
+          "text": "dar",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 24335.12,
+          "endMs": 24494.7
+        },
+        {
+          "index": 64,
+          "text": "un",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 24507.96,
+          "endMs": 24640.92
+        },
+        {
+          "index": 65,
+          "text": "paso",
+          "sceneId": "disciplina",
+          "isKeyword": true,
+          "startMs": 24654.25,
+          "endMs": 24973.42
+        },
+        {
+          "index": 66,
+          "text": "más,",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 24986.71,
+          "endMs": 25345.75
+        }
+      ]
+    },
+    {
+      "sceneId": "disciplina",
+      "startMs": 25531.92,
+      "endMs": 26702.12,
+      "words": [
+        {
+          "index": 67,
+          "text": "aunque",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 25531.92,
+          "endMs": 25824.46
+        },
+        {
+          "index": 68,
+          "text": "nadie",
+          "sceneId": "disciplina",
+          "isKeyword": true,
+          "startMs": 25837.75,
+          "endMs": 26196.79
+        },
+        {
+          "index": 69,
+          "text": "te",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 26210.12,
+          "endMs": 26316.5
+        },
+        {
+          "index": 70,
+          "text": "mire.",
+          "sceneId": "disciplina",
+          "isKeyword": false,
+          "startMs": 26329.79,
+          "endMs": 26702.12
+        }
+      ]
+    },
+    {
+      "sceneId": "constancia",
+      "startMs": 27619.67,
+      "endMs": 29348.37,
+      "words": [
+        {
+          "index": 71,
+          "text": "Cada",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 27619.67,
+          "endMs": 27898.92
+        },
+        {
+          "index": 72,
+          "text": "práctica",
+          "sceneId": "constancia",
+          "isKeyword": true,
+          "startMs": 27912.25,
+          "endMs": 28390.96
+        },
+        {
+          "index": 73,
+          "text": "discreta",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 28404.25,
+          "endMs": 28949.46
+        },
+        {
+          "index": 74,
+          "text": "parece",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 28962.75,
+          "endMs": 29348.37
+        }
+      ]
+    },
+    {
+      "sceneId": "constancia",
+      "startMs": 29361.71,
+      "endMs": 31063.83,
+      "words": [
+        {
+          "index": 75,
+          "text": "insignificante",
+          "sceneId": "constancia",
+          "isKeyword": true,
+          "startMs": 29361.71,
+          "endMs": 30279.25
+        },
+        {
+          "index": 76,
+          "text": "por",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 30292.54,
+          "endMs": 30465.42
+        },
+        {
+          "index": 77,
+          "text": "separado,",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 30478.71,
+          "endMs": 31063.83
+        }
+      ]
+    },
+    {
+      "sceneId": "constancia",
+      "startMs": 31369.67,
+      "endMs": 32832.46,
+      "words": [
+        {
+          "index": 78,
+          "text": "pero",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 31369.67,
+          "endMs": 31595.75
+        },
+        {
+          "index": 79,
+          "text": "juntas",
+          "sceneId": "constancia",
+          "isKeyword": true,
+          "startMs": 31609.04,
+          "endMs": 32021.29
+        },
+        {
+          "index": 80,
+          "text": "construyen",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 32034.58,
+          "endMs": 32646.29
+        },
+        {
+          "index": 81,
+          "text": "una",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 32659.58,
+          "endMs": 32832.46
+        }
+      ]
+    },
+    {
+      "sceneId": "constancia",
+      "startMs": 32845.75,
+      "endMs": 33883.0,
+      "words": [
+        {
+          "index": 82,
+          "text": "base",
+          "sceneId": "constancia",
+          "isKeyword": true,
+          "startMs": 32845.75,
+          "endMs": 33164.92
+        },
+        {
+          "index": 83,
+          "text": "que",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 33178.21,
+          "endMs": 33324.5
+        },
+        {
+          "index": 84,
+          "text": "el",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 33337.75,
+          "endMs": 33457.42
+        },
+        {
+          "index": 85,
+          "text": "talento",
+          "sceneId": "constancia",
+          "isKeyword": true,
+          "startMs": 33470.75,
+          "endMs": 33883.0
+        }
+      ]
+    },
+    {
+      "sceneId": "constancia",
+      "startMs": 33896.29,
+      "endMs": 36023.91,
+      "words": [
+        {
+          "index": 86,
+          "text": "improvisado",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 33896.29,
+          "endMs": 34561.17
+        },
+        {
+          "index": 87,
+          "text": "nunca",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 34574.46,
+          "endMs": 34986.71
+        },
+        {
+          "index": 88,
+          "text": "logra",
+          "sceneId": "constancia",
+          "isKeyword": false,
+          "startMs": 35000.0,
+          "endMs": 35359.04
+        },
+        {
+          "index": 89,
+          "text": "sostener.",
+          "sceneId": "constancia",
+          "isKeyword": true,
+          "startMs": 35372.33,
+          "endMs": 36023.91
+        }
+      ]
+    },
+    {
+      "sceneId": "tropiezos",
+      "startMs": 36941.5,
+      "endMs": 38191.46,
+      "words": [
+        {
+          "index": 90,
+          "text": "Los",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 36941.5,
+          "endMs": 37180.88
+        },
+        {
+          "index": 91,
+          "text": "primeros",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 37194.17,
+          "endMs": 37619.71
+        },
+        {
+          "index": 92,
+          "text": "tropiezos",
+          "sceneId": "tropiezos",
+          "isKeyword": true,
+          "startMs": 37632.96,
+          "endMs": 38191.46
+        }
+      ]
+    },
+    {
+      "sceneId": "tropiezos",
+      "startMs": 38204.79,
+      "endMs": 39162.21,
+      "words": [
+        {
+          "index": 93,
+          "text": "no",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 38204.79,
+          "endMs": 38364.37
+        },
+        {
+          "index": 94,
+          "text": "te",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 38377.67,
+          "endMs": 38484.05
+        },
+        {
+          "index": 95,
+          "text": "descartan:",
+          "sceneId": "tropiezos",
+          "isKeyword": true,
+          "startMs": 38497.33,
+          "endMs": 39162.21
+        }
+      ]
+    },
+    {
+      "sceneId": "tropiezos",
+      "startMs": 39481.38,
+      "endMs": 40691.5,
+      "words": [
+        {
+          "index": 96,
+          "text": "solo",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 39481.38,
+          "endMs": 39773.92
+        },
+        {
+          "index": 97,
+          "text": "filtran",
+          "sceneId": "tropiezos",
+          "isKeyword": true,
+          "startMs": 39787.25,
+          "endMs": 40252.67
+        },
+        {
+          "index": 98,
+          "text": "a",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 40265.96,
+          "endMs": 40332.46
+        },
+        {
+          "index": 99,
+          "text": "quienes",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 40345.75,
+          "endMs": 40691.5
+        }
+      ]
+    },
+    {
+      "sceneId": "tropiezos",
+      "startMs": 40704.79,
+      "endMs": 42140.96,
+      "words": [
+        {
+          "index": 100,
+          "text": "buscaban",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 40704.79,
+          "endMs": 41196.83
+        },
+        {
+          "index": 101,
+          "text": "atajos",
+          "sceneId": "tropiezos",
+          "isKeyword": true,
+          "startMs": 41210.12,
+          "endMs": 41662.24
+        },
+        {
+          "index": 102,
+          "text": "de",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 41675.54,
+          "endMs": 41768.62
+        },
+        {
+          "index": 103,
+          "text": "quienes",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 41781.92,
+          "endMs": 42140.96
+        }
+      ]
+    },
+    {
+      "sceneId": "tropiezos",
+      "startMs": 42154.25,
+      "endMs": 43829.79,
+      "words": [
+        {
+          "index": 104,
+          "text": "realmente",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 42154.25,
+          "endMs": 42699.46
+        },
+        {
+          "index": 105,
+          "text": "deciden",
+          "sceneId": "tropiezos",
+          "isKeyword": false,
+          "startMs": 42712.75,
+          "endMs": 43231.37
+        },
+        {
+          "index": 106,
+          "text": "quedarse.",
+          "sceneId": "tropiezos",
+          "isKeyword": true,
+          "startMs": 43244.67,
+          "endMs": 43829.79
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 44747.33,
+      "endMs": 46223.41,
+      "words": [
+        {
+          "index": 107,
+          "text": "No",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 44747.33,
+          "endMs": 44946.79
+        },
+        {
+          "index": 108,
+          "text": "necesitas",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 44960.12,
+          "endMs": 45625.0
+        },
+        {
+          "index": 109,
+          "text": "perfección",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 45638.29,
+          "endMs": 46223.41
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 46236.71,
+      "endMs": 46914.92,
+      "words": [
+        {
+          "index": 110,
+          "text": "para",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 46236.71,
+          "endMs": 46409.59
+        },
+        {
+          "index": 111,
+          "text": "empezar,",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 46422.88,
+          "endMs": 46914.92
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 47234.04,
+      "endMs": 48789.87,
+      "words": [
+        {
+          "index": 112,
+          "text": "ni",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 47234.04,
+          "endMs": 47353.71
+        },
+        {
+          "index": 113,
+          "text": "aplausos",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 47367.04,
+          "endMs": 47925.54
+        },
+        {
+          "index": 114,
+          "text": "para",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 47938.83,
+          "endMs": 48138.29
+        },
+        {
+          "index": 115,
+          "text": "continuar.",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 48151.58,
+          "endMs": 48789.87
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 49707.46,
+      "endMs": 50531.92,
+      "words": [
+        {
+          "index": 116,
+          "text": "Vuelve",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 49707.46,
+          "endMs": 50026.63
+        },
+        {
+          "index": 117,
+          "text": "mañana,",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 50039.88,
+          "endMs": 50531.92
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 50864.38,
+      "endMs": 51968.09,
+      "words": [
+        {
+          "index": 118,
+          "text": "repite",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 50864.38,
+          "endMs": 51263.3
+        },
+        {
+          "index": 119,
+          "text": "el",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 51276.58,
+          "endMs": 51369.66
+        },
+        {
+          "index": 120,
+          "text": "proceso",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 51382.96,
+          "endMs": 51901.58
+        },
+        {
+          "index": 121,
+          "text": "y",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 51914.88,
+          "endMs": 51968.09
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 51981.38,
+      "endMs": 53351.04,
+      "words": [
+        {
+          "index": 122,
+          "text": "deja",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 51981.38,
+          "endMs": 52313.84
+        },
+        {
+          "index": 123,
+          "text": "que",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 52327.12,
+          "endMs": 52473.41
+        },
+        {
+          "index": 124,
+          "text": "tu",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 52486.71,
+          "endMs": 52619.67
+        },
+        {
+          "index": 125,
+          "text": "constancia",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 52632.96,
+          "endMs": 53351.04
+        }
+      ]
+    },
+    {
+      "sceneId": "cierre",
+      "startMs": 53364.38,
+      "endMs": 54122.34,
+      "words": [
+        {
+          "index": 126,
+          "text": "hable",
+          "sceneId": "cierre",
+          "isKeyword": true,
+          "startMs": 53364.38,
+          "endMs": 53617.05
+        },
+        {
+          "index": 127,
+          "text": "por",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 53630.33,
+          "endMs": 53843.08
+        },
+        {
+          "index": 128,
+          "text": "ti.",
+          "sceneId": "cierre",
+          "isKeyword": false,
+          "startMs": 53856.38,
+          "endMs": 54122.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "index": 0,
+      "text": "Casi",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 103.21,
+      "endMs": 422.38
+    },
+    {
+      "index": 1,
+      "text": "nadie",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 435.62,
+      "endMs": 807.95
+    },
+    {
+      "index": 2,
+      "text": "habla",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 821.29,
+      "endMs": 1060.67
+    },
+    {
+      "index": 3,
+      "text": "del",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 1073.92,
+      "endMs": 1260.09
+    },
+    {
+      "index": 4,
+      "text": "silencio",
+      "sceneId": "inicio",
+      "isKeyword": true,
+      "startMs": 1273.42,
+      "endMs": 1778.75
+    },
+    {
+      "index": 5,
+      "text": "de",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 1792.04,
+      "endMs": 1898.42
+    },
+    {
+      "index": 6,
+      "text": "los",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 1911.71,
+      "endMs": 2097.88
+    },
+    {
+      "index": 7,
+      "text": "primeros",
+      "sceneId": "inicio",
+      "isKeyword": true,
+      "startMs": 2111.17,
+      "endMs": 2589.88
+    },
+    {
+      "index": 8,
+      "text": "intentos.",
+      "sceneId": "inicio",
+      "isKeyword": true,
+      "startMs": 2603.21,
+      "endMs": 3347.88
+    },
+    {
+      "index": 9,
+      "text": "Empiezas",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 4268.62,
+      "endMs": 4893.62
+    },
+    {
+      "index": 10,
+      "text": "con",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 4906.92,
+      "endMs": 5093.09
+    },
+    {
+      "index": 11,
+      "text": "dudas,",
+      "sceneId": "inicio",
+      "isKeyword": true,
+      "startMs": 5106.38,
+      "endMs": 5545.21
+    },
+    {
+      "index": 12,
+      "text": "con",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 5771.29,
+      "endMs": 5957.46
+    },
+    {
+      "index": 13,
+      "text": "manos",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 5970.75,
+      "endMs": 6343.08
+    },
+    {
+      "index": 14,
+      "text": "torpes",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 6356.38,
+      "endMs": 6781.92
+    },
+    {
+      "index": 15,
+      "text": "y",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 6795.21,
+      "endMs": 6848.42
+    },
+    {
+      "index": 16,
+      "text": "sin",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 6861.71,
+      "endMs": 7061.17
+    },
+    {
+      "index": 17,
+      "text": "ninguna",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 7074.46,
+      "endMs": 7486.71
+    },
+    {
+      "index": 18,
+      "text": "garantía",
+      "sceneId": "inicio",
+      "isKeyword": true,
+      "startMs": 7500.0,
+      "endMs": 8071.79
+    },
+    {
+      "index": 19,
+      "text": "de",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 8085.12,
+      "endMs": 8218.08
+    },
+    {
+      "index": 20,
+      "text": "que",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 8231.38,
+      "endMs": 8364.34
+    },
+    {
+      "index": 21,
+      "text": "valga",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 8377.67,
+      "endMs": 8710.13
+    },
+    {
+      "index": 22,
+      "text": "la",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 8723.42,
+      "endMs": 8843.09
+    },
+    {
+      "index": 23,
+      "text": "pena.",
+      "sceneId": "inicio",
+      "isKeyword": false,
+      "startMs": 8856.38,
+      "endMs": 9268.63
+    },
+    {
+      "index": 24,
+      "text": "El",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 10186.17,
+      "endMs": 10398.92
+    },
+    {
+      "index": 25,
+      "text": "error",
+      "sceneId": "tiempo",
+      "isKeyword": true,
+      "startMs": 10412.25,
+      "endMs": 10744.71
+    },
+    {
+      "index": 26,
+      "text": "no",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 10757.96,
+      "endMs": 10944.13
+    },
+    {
+      "index": 27,
+      "text": "es",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 10957.46,
+      "endMs": 11090.42
+    },
+    {
+      "index": 28,
+      "text": "fallar",
+      "sceneId": "tiempo",
+      "isKeyword": true,
+      "startMs": 11103.71,
+      "endMs": 11462.75
+    },
+    {
+      "index": 29,
+      "text": "una",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 11476.08,
+      "endMs": 11635.66
+    },
+    {
+      "index": 30,
+      "text": "vez;",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 11648.92,
+      "endMs": 11968.09
+    },
+    {
+      "index": 31,
+      "text": "es",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 12273.92,
+      "endMs": 12460.09
+    },
+    {
+      "index": 32,
+      "text": "exigir",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 12473.42,
+      "endMs": 12965.46
+    },
+    {
+      "index": 33,
+      "text": "resultados",
+      "sceneId": "tiempo",
+      "isKeyword": true,
+      "startMs": 12978.71,
+      "endMs": 13630.29
+    },
+    {
+      "index": 34,
+      "text": "de",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 13643.62,
+      "endMs": 13736.7
+    },
+    {
+      "index": 35,
+      "text": "un",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 13750.0,
+      "endMs": 13936.17
+    },
+    {
+      "index": 36,
+      "text": "año",
+      "sceneId": "tiempo",
+      "isKeyword": true,
+      "startMs": 13949.46,
+      "endMs": 14228.71
+    },
+    {
+      "index": 37,
+      "text": "cuando",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 14242.04,
+      "endMs": 14521.29
+    },
+    {
+      "index": 38,
+      "text": "apenas",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 14534.58,
+      "endMs": 14973.41
+    },
+    {
+      "index": 39,
+      "text": "llevas",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 14986.71,
+      "endMs": 15345.75
+    },
+    {
+      "index": 40,
+      "text": "una",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 15359.04,
+      "endMs": 15531.92
+    },
+    {
+      "index": 41,
+      "text": "semana",
+      "sceneId": "tiempo",
+      "isKeyword": true,
+      "startMs": 15545.21,
+      "endMs": 15970.75
+    },
+    {
+      "index": 42,
+      "text": "tocando",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 15984.04,
+      "endMs": 16436.16
+    },
+    {
+      "index": 43,
+      "text": "la",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 16449.46,
+      "endMs": 16542.54
+    },
+    {
+      "index": 44,
+      "text": "puerta.",
+      "sceneId": "tiempo",
+      "isKeyword": false,
+      "startMs": 16555.83,
+      "endMs": 17047.87
+    },
+    {
+      "index": 45,
+      "text": "La",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 17965.42,
+      "endMs": 18111.71
+    },
+    {
+      "index": 46,
+      "text": "disciplina",
+      "sceneId": "disciplina",
+      "isKeyword": true,
+      "startMs": 18125.0,
+      "endMs": 18763.29
+    },
+    {
+      "index": 47,
+      "text": "no",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 18776.58,
+      "endMs": 19002.66
+    },
+    {
+      "index": 48,
+      "text": "nace",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 19015.96,
+      "endMs": 19375.0
+    },
+    {
+      "index": 49,
+      "text": "del",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 19388.29,
+      "endMs": 19561.17
+    },
+    {
+      "index": 50,
+      "text": "entusiasmo.",
+      "sceneId": "disciplina",
+      "isKeyword": true,
+      "startMs": 19574.46,
+      "endMs": 20292.54
+    },
+    {
+      "index": 51,
+      "text": "Nace",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 21210.12,
+      "endMs": 21609.04
+    },
+    {
+      "index": 52,
+      "text": "el",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 21622.33,
+      "endMs": 21715.41
+    },
+    {
+      "index": 53,
+      "text": "día",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 21728.71,
+      "endMs": 21981.38
+    },
+    {
+      "index": 54,
+      "text": "que",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 21994.67,
+      "endMs": 22127.63
+    },
+    {
+      "index": 55,
+      "text": "el",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 22140.96,
+      "endMs": 22247.34
+    },
+    {
+      "index": 56,
+      "text": "cansancio",
+      "sceneId": "disciplina",
+      "isKeyword": true,
+      "startMs": 22260.62,
+      "endMs": 22872.33
+    },
+    {
+      "index": 57,
+      "text": "te",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 22885.62,
+      "endMs": 23005.29
+    },
+    {
+      "index": 58,
+      "text": "pide",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 23018.62,
+      "endMs": 23311.16
+    },
+    {
+      "index": 59,
+      "text": "parar",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 23324.46,
+      "endMs": 23656.92
+    },
+    {
+      "index": 60,
+      "text": "y",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 23670.21,
+      "endMs": 23750.0
+    },
+    {
+      "index": 61,
+      "text": "tú",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 23763.29,
+      "endMs": 23869.67
+    },
+    {
+      "index": 62,
+      "text": "eliges",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 23882.96,
+      "endMs": 24321.79
+    },
+    {
+      "index": 63,
+      "text": "dar",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 24335.12,
+      "endMs": 24494.7
+    },
+    {
+      "index": 64,
+      "text": "un",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 24507.96,
+      "endMs": 24640.92
+    },
+    {
+      "index": 65,
+      "text": "paso",
+      "sceneId": "disciplina",
+      "isKeyword": true,
+      "startMs": 24654.25,
+      "endMs": 24973.42
+    },
+    {
+      "index": 66,
+      "text": "más,",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 24986.71,
+      "endMs": 25345.75
+    },
+    {
+      "index": 67,
+      "text": "aunque",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 25531.92,
+      "endMs": 25824.46
+    },
+    {
+      "index": 68,
+      "text": "nadie",
+      "sceneId": "disciplina",
+      "isKeyword": true,
+      "startMs": 25837.75,
+      "endMs": 26196.79
+    },
+    {
+      "index": 69,
+      "text": "te",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 26210.12,
+      "endMs": 26316.5
+    },
+    {
+      "index": 70,
+      "text": "mire.",
+      "sceneId": "disciplina",
+      "isKeyword": false,
+      "startMs": 26329.79,
+      "endMs": 26702.12
+    },
+    {
+      "index": 71,
+      "text": "Cada",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 27619.67,
+      "endMs": 27898.92
+    },
+    {
+      "index": 72,
+      "text": "práctica",
+      "sceneId": "constancia",
+      "isKeyword": true,
+      "startMs": 27912.25,
+      "endMs": 28390.96
+    },
+    {
+      "index": 73,
+      "text": "discreta",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 28404.25,
+      "endMs": 28949.46
+    },
+    {
+      "index": 74,
+      "text": "parece",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 28962.75,
+      "endMs": 29348.37
+    },
+    {
+      "index": 75,
+      "text": "insignificante",
+      "sceneId": "constancia",
+      "isKeyword": true,
+      "startMs": 29361.71,
+      "endMs": 30279.25
+    },
+    {
+      "index": 76,
+      "text": "por",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 30292.54,
+      "endMs": 30465.42
+    },
+    {
+      "index": 77,
+      "text": "separado,",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 30478.71,
+      "endMs": 31063.83
+    },
+    {
+      "index": 78,
+      "text": "pero",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 31369.67,
+      "endMs": 31595.75
+    },
+    {
+      "index": 79,
+      "text": "juntas",
+      "sceneId": "constancia",
+      "isKeyword": true,
+      "startMs": 31609.04,
+      "endMs": 32021.29
+    },
+    {
+      "index": 80,
+      "text": "construyen",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 32034.58,
+      "endMs": 32646.29
+    },
+    {
+      "index": 81,
+      "text": "una",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 32659.58,
+      "endMs": 32832.46
+    },
+    {
+      "index": 82,
+      "text": "base",
+      "sceneId": "constancia",
+      "isKeyword": true,
+      "startMs": 32845.75,
+      "endMs": 33164.92
+    },
+    {
+      "index": 83,
+      "text": "que",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 33178.21,
+      "endMs": 33324.5
+    },
+    {
+      "index": 84,
+      "text": "el",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 33337.75,
+      "endMs": 33457.42
+    },
+    {
+      "index": 85,
+      "text": "talento",
+      "sceneId": "constancia",
+      "isKeyword": true,
+      "startMs": 33470.75,
+      "endMs": 33883.0
+    },
+    {
+      "index": 86,
+      "text": "improvisado",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 33896.29,
+      "endMs": 34561.17
+    },
+    {
+      "index": 87,
+      "text": "nunca",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 34574.46,
+      "endMs": 34986.71
+    },
+    {
+      "index": 88,
+      "text": "logra",
+      "sceneId": "constancia",
+      "isKeyword": false,
+      "startMs": 35000.0,
+      "endMs": 35359.04
+    },
+    {
+      "index": 89,
+      "text": "sostener.",
+      "sceneId": "constancia",
+      "isKeyword": true,
+      "startMs": 35372.33,
+      "endMs": 36023.91
+    },
+    {
+      "index": 90,
+      "text": "Los",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 36941.5,
+      "endMs": 37180.88
+    },
+    {
+      "index": 91,
+      "text": "primeros",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 37194.17,
+      "endMs": 37619.71
+    },
+    {
+      "index": 92,
+      "text": "tropiezos",
+      "sceneId": "tropiezos",
+      "isKeyword": true,
+      "startMs": 37632.96,
+      "endMs": 38191.46
+    },
+    {
+      "index": 93,
+      "text": "no",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 38204.79,
+      "endMs": 38364.37
+    },
+    {
+      "index": 94,
+      "text": "te",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 38377.67,
+      "endMs": 38484.05
+    },
+    {
+      "index": 95,
+      "text": "descartan:",
+      "sceneId": "tropiezos",
+      "isKeyword": true,
+      "startMs": 38497.33,
+      "endMs": 39162.21
+    },
+    {
+      "index": 96,
+      "text": "solo",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 39481.38,
+      "endMs": 39773.92
+    },
+    {
+      "index": 97,
+      "text": "filtran",
+      "sceneId": "tropiezos",
+      "isKeyword": true,
+      "startMs": 39787.25,
+      "endMs": 40252.67
+    },
+    {
+      "index": 98,
+      "text": "a",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 40265.96,
+      "endMs": 40332.46
+    },
+    {
+      "index": 99,
+      "text": "quienes",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 40345.75,
+      "endMs": 40691.5
+    },
+    {
+      "index": 100,
+      "text": "buscaban",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 40704.79,
+      "endMs": 41196.83
+    },
+    {
+      "index": 101,
+      "text": "atajos",
+      "sceneId": "tropiezos",
+      "isKeyword": true,
+      "startMs": 41210.12,
+      "endMs": 41662.24
+    },
+    {
+      "index": 102,
+      "text": "de",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 41675.54,
+      "endMs": 41768.62
+    },
+    {
+      "index": 103,
+      "text": "quienes",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 41781.92,
+      "endMs": 42140.96
+    },
+    {
+      "index": 104,
+      "text": "realmente",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 42154.25,
+      "endMs": 42699.46
+    },
+    {
+      "index": 105,
+      "text": "deciden",
+      "sceneId": "tropiezos",
+      "isKeyword": false,
+      "startMs": 42712.75,
+      "endMs": 43231.37
+    },
+    {
+      "index": 106,
+      "text": "quedarse.",
+      "sceneId": "tropiezos",
+      "isKeyword": true,
+      "startMs": 43244.67,
+      "endMs": 43829.79
+    },
+    {
+      "index": 107,
+      "text": "No",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 44747.33,
+      "endMs": 44946.79
+    },
+    {
+      "index": 108,
+      "text": "necesitas",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 44960.12,
+      "endMs": 45625.0
+    },
+    {
+      "index": 109,
+      "text": "perfección",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 45638.29,
+      "endMs": 46223.41
+    },
+    {
+      "index": 110,
+      "text": "para",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 46236.71,
+      "endMs": 46409.59
+    },
+    {
+      "index": 111,
+      "text": "empezar,",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 46422.88,
+      "endMs": 46914.92
+    },
+    {
+      "index": 112,
+      "text": "ni",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 47234.04,
+      "endMs": 47353.71
+    },
+    {
+      "index": 113,
+      "text": "aplausos",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 47367.04,
+      "endMs": 47925.54
+    },
+    {
+      "index": 114,
+      "text": "para",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 47938.83,
+      "endMs": 48138.29
+    },
+    {
+      "index": 115,
+      "text": "continuar.",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 48151.58,
+      "endMs": 48789.87
+    },
+    {
+      "index": 116,
+      "text": "Vuelve",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 49707.46,
+      "endMs": 50026.63
+    },
+    {
+      "index": 117,
+      "text": "mañana,",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 50039.88,
+      "endMs": 50531.92
+    },
+    {
+      "index": 118,
+      "text": "repite",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 50864.38,
+      "endMs": 51263.3
+    },
+    {
+      "index": 119,
+      "text": "el",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 51276.58,
+      "endMs": 51369.66
+    },
+    {
+      "index": 120,
+      "text": "proceso",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 51382.96,
+      "endMs": 51901.58
+    },
+    {
+      "index": 121,
+      "text": "y",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 51914.88,
+      "endMs": 51968.09
+    },
+    {
+      "index": 122,
+      "text": "deja",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 51981.38,
+      "endMs": 52313.84
+    },
+    {
+      "index": 123,
+      "text": "que",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 52327.12,
+      "endMs": 52473.41
+    },
+    {
+      "index": 124,
+      "text": "tu",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 52486.71,
+      "endMs": 52619.67
+    },
+    {
+      "index": 125,
+      "text": "constancia",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 52632.96,
+      "endMs": 53351.04
+    },
+    {
+      "index": 126,
+      "text": "hable",
+      "sceneId": "cierre",
+      "isKeyword": true,
+      "startMs": 53364.38,
+      "endMs": 53617.05
+    },
+    {
+      "index": 127,
+      "text": "por",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 53630.33,
+      "endMs": 53843.08
+    },
+    {
+      "index": 128,
+      "text": "ti.",
+      "sceneId": "cierre",
+      "isKeyword": false,
+      "startMs": 53856.38,
+      "endMs": 54122.34
+    }
+  ]
+}

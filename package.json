@@ -2,13 +2,16 @@
   "name": "video-auto",
   "version": "1.0.0",
   "private": true,
-  "description": "Proyecto de Remotion para renderizar MainVideo (1080x1920, 30 fps, 1800 frames)",
+  "description": "Proyecto de Remotion con Edge TTS en español para renderizar MainVideo (1080x1920, 30 fps)",
   "scripts": {
+    "generate-audio": "python3 scripts/generate_audio.py",
+    "typecheck": "tsc --noEmit",
     "start": "remotion studio src/index.tsx",
     "render": "remotion render src/index.tsx MainVideo out/video.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "remotion": "4.0.551"

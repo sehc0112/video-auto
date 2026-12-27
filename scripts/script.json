@@ -1,0 +1,63 @@
+{
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-6%",
+  "pitch": "-2Hz",
+  "fps": 30,
+  "outroSeconds": 1.4,
+  "scenes": [
+    {
+      "id": "inicio",
+      "icon": "spark",
+      "headlineTop": "EL SILENCIO DEL",
+      "headlineAccent": "PRIMER INTENTO",
+      "headlineBottom": "",
+      "narration": "Casi nadie habla del silencio de los primeros intentos. Empiezas con dudas, con manos torpes y sin ninguna garantía de que valga la pena.",
+      "keywords": ["silencio", "primeros", "intentos", "dudas", "garantía"]
+    },
+    {
+      "id": "tiempo",
+      "icon": "hourglass",
+      "headlineTop": "NO EXIJAS",
+      "headlineAccent": "TODO HOY",
+      "headlineBottom": "",
+      "narration": "El error no es fallar una vez; es exigir resultados de un año cuando apenas llevas una semana tocando la puerta.",
+      "keywords": ["error", "fallar", "resultados", "año", "semana"]
+    },
+    {
+      "id": "disciplina",
+      "icon": "steps",
+      "headlineTop": "DISCIPLINA ES",
+      "headlineAccent": "UN PASO MÁS",
+      "headlineBottom": "",
+      "narration": "La disciplina no nace del entusiasmo. Nace el día que el cansancio te pide parar y tú eliges dar un paso más, aunque nadie te mire.",
+      "keywords": ["disciplina", "entusiasmo", "cansancio", "paso", "nadie"]
+    },
+    {
+      "id": "constancia",
+      "icon": "bars",
+      "headlineTop": "CONSTANCIA",
+      "headlineAccent": "QUE CONSTRUYE",
+      "headlineBottom": "",
+      "narration": "Cada práctica discreta parece insignificante por separado, pero juntas construyen una base que el talento improvisado nunca logra sostener.",
+      "keywords": ["práctica", "insignificante", "juntas", "base", "talento", "sostener"]
+    },
+    {
+      "id": "tropiezos",
+      "icon": "mountain",
+      "headlineTop": "LOS TROPIEZOS",
+      "headlineAccent": "FILTRAN",
+      "headlineBottom": "",
+      "narration": "Los primeros tropiezos no te descartan: solo filtran a quienes buscaban atajos de quienes realmente deciden quedarse.",
+      "keywords": ["tropiezos", "descartan", "filtran", "atajos", "quedarse"]
+    },
+    {
+      "id": "cierre",
+      "icon": "horizon",
+      "headlineTop": "DEJA QUE TU",
+      "headlineAccent": "CONSTANCIA",
+      "headlineBottom": "HABLE POR TI",
+      "narration": "No necesitas perfección para empezar, ni aplausos para continuar. Vuelve mañana, repite el proceso y deja que tu constancia hable por ti.",
+      "keywords": ["perfección", "empezar", "continuar", "mañana", "proceso", "constancia", "hable"]
+    }
+  ]
+}

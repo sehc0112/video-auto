@@ -7,7 +7,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Bajar codigo
+      - name: Bajar código
         uses: actions/checkout@v4
 
       - name: Instalar Node.js
@@ -15,8 +15,22 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar Edge TTS y utilidades de audio
+        run: python -m pip install --upgrade pip edge-tts mutagen
+
+      - name: Generar audio en español y calcular duración real
+        run: python scripts/generate_audio.py
+
       - name: Instalar dependencias
         run: npm install
+
+      - name: Verificar tipos TypeScript
+        run: npx tsc --noEmit
 
       - name: Renderizar MP4
         run: npx remotion render src/index.tsx MainVideo out/video.mp4
